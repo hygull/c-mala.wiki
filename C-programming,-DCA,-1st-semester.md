@@ -1,4 +1,4 @@
-### DCA assignments - Nagarjuna Science college, Raipur(CG), 1st semester
+## DCA assignments - Nagarjuna Science college, Raipur(CG)
 
 ##### Write a program to print "Hello DCA"
 
