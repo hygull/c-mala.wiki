@@ -345,7 +345,7 @@ void main()
     
     if(choice == 5) {
         c = a % b;
-        printf("%d %% %d = %d", a, b, c);
+        printf("%d %% %d = %d", a, b, c);  /*  %% is used to print %  */
     }
 }
 
@@ -403,5 +403,114 @@ Arithmetic operations
 5. Modulus
 Please choose one option:    5
 10 % 5 = 0
+*/
+```
+
+##### 12 - Write a program to demonstrate the use of relational operators { <, <=, >, >=, ==, !=}
+
+```C
+/*
+  Date of creation: 11 November 2017,
+  Title: Write a program to demonstrate the use of relational operators,
+  Coded by: Rishikesh Agrawani
+*/
+
+// Include header file
+#include<stdio.h>
+
+// Definition of main() function
+void main() 
+{
+  int a = 10;
+  int b = 5;
+  int c = 6;
+  
+  /* < operator (less than) */
+  if( b < a ) {
+      printf("%d is less than %d.\n", b, a);
+  }
+  
+  /* <= operator (less than or equal than) */
+  if( b <= 5 ) {
+      printf("%d is less than or equal to %d\n", b, 5);
+  }
+
+  /* > operator (greater than) */
+  if( a > c ) {
+      printf("%d is greater than %d.\n", a, c);
+  }
+  
+  /* <= operator (greater than or equal to) */
+  if( b >= 4 ) {
+      printf("%d is greater than or equal to %d.\n", b, 4);
+  }
+  
+  /* == operator (equal to) */
+  if( c == 6 ) {
+      printf("%d is equal to %d.\n", c, 6);
+  }
+  
+  /* != operator (not equal to) */
+  if( a != 7) {
+      printf("%d is not equal to %d", a, 7);
+  } else {
+      printf("Enjoy C programming");
+  }
+  
+}
+
+/* Output:-
+5 is less than 10.
+5 is less than or equal to 5
+10 is greater than 6.
+5 is greater than or equal to 4.
+6 is equal to 6.
+10 is not equal to 7
+*/
+```
+
+##### 13 - Write a program to demonstrate the use of logical operators
+
+```C
+/*
+  Date of creation: 11 November 2017,
+  Title: Write a program to demonstrate the use of logical operators,
+  Coded by: Rishikesh Agrawani
+*/
+
+#include<stdio.h>
+
+void main() 
+{
+  int a = 10;
+  int b = 5;
+  int c = 6;
+  
+  /* && operator (LOGICAL AND) */
+  if( (b < a) && (c < a)) {
+      printf("%d is less than %d AND %d is less than %d.\n", b, a, c, a);
+  } else {
+      printf("Great");
+  }
+  
+   /* && operator (LOGICAL AND) */
+  if( (b < a) || (c > a)) {
+      printf("%d is less than %d OR %d is greater than %d.\n", b, a, c, a);
+  } else {
+      printf("Excellent");
+  }
+  
+  /* ! operator (LOGICAL NOT) */
+  if( !(b > a) ) {
+      printf("%d is NOT greater than %d", b, a);
+  } else {
+      printf("Nice");
+  }
+}
+
+/* Output:-
+5 is less than 10 AND 6 is less than 10.
+5 is less than 10 OR 6 is greater than 10.
+5 is NOT greater than 10
 */
 ```
