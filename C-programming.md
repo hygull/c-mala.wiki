@@ -1,4 +1,4 @@
-# C programming - DCA assignments
+# DCA assignments - Nagarjuna Science college, Raipur(CG), 1st year
 
 ##### 
 
