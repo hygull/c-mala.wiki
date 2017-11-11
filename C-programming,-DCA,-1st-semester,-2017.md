@@ -514,3 +514,151 @@ void main()
 5 is NOT greater than 10
 */
 ```
+
+##### 14 - Write a program to use increment operator
+
+```C
+/*
+  Date of creation: 11 November 2017,
+  Title: Write a program to use increment operator,
+  Coded by: Rishikesh Agrawani
+*/
+
+#include<stdio.h>
+
+void main() 
+{
+  int a = 10;
+  int b = 5;
+  int c;
+  
+  // Using post-increment operator
+  // first assign current value 10 then increment by 1
+  c = a++;   
+  printf("%d, %d", a, c);
+  printf("\n");
+  
+  // Using pre-increment operator
+  // first increment then assign incremented value
+  c = ++b;
+  printf("%d, %d\n", b, c);
+  
+  c = ++b;
+  printf("%d, %d", b, c);
+}
+
+/* Output:-
+11, 10
+6, 6
+7, 7
+*/
+```
+
+##### 15 - Write a program to use decrement operator
+
+```C
+/*
+  Date of creation: 11 November 2017,
+  Title: Write a program to use decrement operator,
+  Coded by: Rishikesh Agrawani
+*/
+
+#include<stdio.h>
+
+void main() 
+{
+  int a = 10;
+  int b = 5;
+  int c;
+  
+  // Using post-decrement operator
+  // first assign current value 10 then decrement by 1
+  c = a--;   
+  printf("%d, %d", a, c);
+  printf("\n");
+  
+  // Using pre-decrement operator
+  // first decrement then assign decremented value
+  c = --b;
+  printf("%d, %d\n", b, c);
+  
+  c = --b;
+  printf("%d, %d", b, c);
+}
+
+/* Output:-
+9, 10
+4, 4
+3, 3
+*/
+```
+
+##### 16 - Write a program for conditional if statement
+
+```C
+/*
+  Date of creation: 11 November 2017,
+  Title: Write a program for conditional if statement,
+  Coded by: Rishikesh Agrawani
+*/
+
+#include<stdio.h>
+
+void main() 
+{
+  int a = 10;
+  int b = 5;
+  
+  // Example 1
+  if(a > b) {
+      printf("I am Malinikesh & I know %d is greater than %d\n", a, b);
+  }
+  
+  // Example 2
+  if( a == 10) {
+      printf("%d is equal to 10", a);
+  }
+}
+
+/* Output:-
+I am Malinikesh & I know 10 is greater than 5
+10 is equal to 10
+*/
+```
+
+##### 17 - 
+
+```C
+/*
+  Date of creation: 11 November 2017,
+  Title: Write a program for conditional if...else statement,
+  Coded by: Rishikesh Agrawani
+*/
+
+#include<stdio.h>
+
+void main() 
+{
+  int a = 10;
+  int b = 5;
+  
+  // Example 1
+  if(a < b) {
+      printf("I am Malinikesh & I know %d is greater than %d\n", a, b);
+  } else {
+      printf("I am Malinikesh & I know %d is greater than %d\n", a, b);
+  }
+  
+  // Example 2
+  if( b != 10) {
+      printf("%d is not equal to 10", b);
+  } else {
+      printf("%d is equal to 10", b);
+  }
+}
+
+/* Output:-
+I am Malinikesh & I know 10 is greater than 5
+5 is not equal to 10
+*/
+```
