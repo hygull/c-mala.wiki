@@ -1,6 +1,6 @@
-# DCA assignments - Nagarjuna Science college, Raipur(CG), 1st year
+## DCA assignments - Nagarjuna Science college, Raipur(CG), 1st year
 
-##### 
+##### Write a program to print "Hello DCA"
 
 ```C
 /*
