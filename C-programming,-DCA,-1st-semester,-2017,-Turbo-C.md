@@ -1,5 +1,7 @@
 ## DCA assignments - Nagarjuna Science college, Raipur(CG)
 
+### Turbo C++ Compiler
+
 ##### 1 - Write a program to print "Hello DCA"
 
 ```C
@@ -822,7 +824,7 @@ void main()
 /*
   Date of creation: 12 November 2017,
   Title: Write a program to demonstrate the use of switch case statement,
-  Coded by: Rishikesh Agrawani
+  Coded by: Rishikesh Agrawani,
   Note: At a time, only 1 case will execute, if match found. Otherwise default section will execute
 */
 
@@ -871,7 +873,7 @@ Programming is really a nice thing in IT world.
 /*
   Date of creation: 12 November 2017,
   Title: Write a program to check whether the given number is even or odd,
-  Coded by: Rishikesh Agrawani
+  Coded by: Rishikesh Agrawani,
   Note: % is known as modulus operator/modular division operator.
         It gives the remainder after division, eg. 12%7 = 5, 9%2 = 1, 11%8 = 3.
         If you divide any number by 2 and remainder is 0 then that number is even.
@@ -979,5 +981,292 @@ void main()
 /* Output:-
 3) 80 is greatest
 1) 45 is greatest
+*/
+```
+
+##### 29 - Write a program to swap two numbers using temporary variable
+
+```C
+/*
+  Date of creation: 12 November 2017,
+  Title: Write a program to swap two numbers using temporary variable,
+  Coded by: Rishikesh Agrawani,
+  Note: Swapping is the process of exchanging the values of 2 variables.
+*/
+
+#include<stdio.h>
+#include<conio.h>
+
+void main() 
+{
+  int a = 12;
+  int b = 9;
+  int temp;
+  
+  printf("Before swapping:-\n");
+  printf("a = %d, b = %d", a, b);
+  printf("\n");
+  
+  // Swapping process goes here
+  temp = a;    // temp=>12, a=>12, b=>9
+  a = b;       // temp=>12, a=>9, b=>9
+  b = temp;    // temp=>12, a=>9, b=>12
+  
+  printf("After swapping:-\n");
+  printf("a = %d, b = %d", a, b);  
+
+  getch();
+}
+
+/* Output:-
+Before swapping:-
+a = 12, b = 9
+After swapping:-
+a = 9, b = 12
+*/
+```
+
+##### 30 - Write a program to swap two numbers without using temporary variable
+
+```C
+/*
+  Date of creation: 12 November 2017,
+  Title: Write a program to swap two numbers without using temporary variable,
+  Coded by: Rishikesh Agrawani,
+  Note: Swapping is the process of exchanging the values of 2 variables.
+*/
+
+#include<stdio.h>
+#include<conio.h>
+
+void main() 
+{
+  int a = 10;
+  int b = 5;
+  
+  printf("Before swapping:-\n");
+  printf("a = %d, b = %d", a, b);
+  printf("\n");
+  
+  // Swapping process goes here
+  a = a + b;    // a=>15, b=>5
+  b = a - b;    // a=>15, b=>10
+  a = a - b;    // a=>5, b=>10
+  
+  printf("After swapping:-\n");
+  printf("a = %d, b = %d", a, b);  
+
+  getch();
+}
+
+/* Output:-
+Before swapping:-
+a = 10, b = 5
+After swapping:-
+a = 5, b = 10
+*/
+```
+
+##### 33 - Write a program to use for loop(looping statement) in C
+
+```C
+/*
+  Date of creation: 12 November 2017,
+  Title: Write a program to use for loop(looping statement) in C,
+  Coded by: Rishikesh Agrawani,
+  Note: 1) for loop is used to execute a statement/block of statements until the
+        specified condition is true
+        2) for loop is used to execute a statement/block of statements for 
+        specific number of times say 10, 5, 6 etc.
+*/
+
+#include<stdio.h>
+#include<conio.h>
+
+void main() 
+{
+  // Example 1
+  // Printing "Malini and Rakhi both are friend" 10 times, each on new line
+  for(int i=1; i<=10; i++) {
+      printf("Malini and Rakhi both are friend\n");
+  }
+   
+  // Example 2
+  // Printing numbers from 1 to 10, each on new line
+  for(int j=1; j<=10; j++) {
+      printf("%d\n", j);
+  }
+
+  getch();
+}
+
+/* Output:-
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+*/
+```
+
+##### 34 - Write a program to use while loop(looping statement) in C
+
+```C
+/*
+  Date of creation: 12 November 2017,
+  Title: Write a program to use while loop(looping statement) in C,
+  Coded by: Rishikesh Agrawani,
+  Note: 1) while loop is also used to execute a statement/block of statements until the
+        specified condition is true
+        2) while loop is used to execute a statement/block of statements for 
+        specific number of times say 10, 5, 6 etc.
+        3) Sometimes it is used when we don't know how many times we want to execute
+        the statement/block of statements.
+*/
+
+#include<stdio.h>
+#include<conio.h>
+
+void main() 
+{
+  // Example 1
+  // Printing "Malini and Rakhi both are friend" 10 times, each on new line
+  int i = 1;
+  while(i<=10)
+  {
+      printf("Malini and Rakhi both are friend\n");
+      i++;
+  }
+   
+  // Example 2
+  // Printing numbers from 1 to 10, each on new line
+  int j = 1;
+  while(j<=10)
+  {
+      printf("%d\n", j);
+      j++;
+  }
+  
+  // Exmaple 3
+  // when k's value will become 5 then exit
+  int k = 1;
+  i = 10;
+  while(1)    // This condition is always true, that is why we have used break statement to terminate the while loop
+  {
+      if(k == 5) {
+          break;   // Go outside of while loop
+      }
+      printf("i = %d\n", i);
+      k++;
+  }
+  
+  printf("Wow!!!");
+
+  getch();
+}
+
+/* Output:-
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+i = 10
+i = 10
+i = 10
+i = 10
+Wow!!!
+*/
+```
+
+##### 35 -  Write a program to use do-while loop(looping statement) in C
+
+```C
+/*
+  Date of creation: 12 November 2017,
+  Title: Write a program to use do-while loop(looping statement) in C,
+  Coded by: Rishikesh Agrawani,
+  Note: 1) do-while loop is also used to execute a statement/block of statements  atleast 1 & until the specified condition is true 
+*/
+
+#include<stdio.h>
+#include<conio.h>
+
+void main() 
+{
+  // Example 1
+  // Printing "Malini and Rakhi both are friend" 10 times, each on new line
+  int i = 1;
+  do
+  {
+      printf("Malini and Rakhi both are friend\n");
+      i++;
+  }
+  while(i<=10);
+  
+  // Example 2
+  // Printing numbers from 1 to 10, each on new line
+  int j = 1;
+  do
+  {
+      printf("%d\n", j);
+      j++;
+  }
+  while(j<=10);
+
+  getch();
+}
+
+/* Output:-
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+Malini and Rakhi both are friend
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
 */
 ```
