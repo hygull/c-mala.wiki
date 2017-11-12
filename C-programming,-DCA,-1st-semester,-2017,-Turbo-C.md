@@ -11,6 +11,7 @@
 
 // Include header file
 #include<stdio.h>
+#include<conio.h>
 
 // Definition of main() function
 void main() 
