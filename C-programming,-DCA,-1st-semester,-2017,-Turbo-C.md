@@ -959,16 +959,16 @@ void main()
   /* Second method (efficient method) */
   a = 45, b = 8, c = 3;
   
-  if(a > b) {  // a>b
+  if(a > b) {      // a>b
       if(a > c) {  // a>b && a>c => a>b>c => a is greatest
           printf("1) %d is greatest\n", a);
-      } else {  // a>b && c>a => c>a>b => c is greatest
+      } else {     // a>b && c>a => c>a>b => c is greatest
           printf("3) %d is greatest\n", c);
       }
-  } else {  // b>a
+  } else {         // b>a
       if(b > c) {  // b>a && b>c  => b is greatest
           printf("2) %d is greatest\n", b);
-      } else {  // b>a && c>b => c>b>a => c is greatest
+      } else {     // b>a && c>b => c>b>a => c is greatest
           printf("3) %d is greatest\n", c);
       }
   }
