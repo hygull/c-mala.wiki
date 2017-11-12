@@ -717,7 +717,7 @@ I am Malinikesh & I know 10 is greater than 5
 
 ```C
 /*
-  Date of creation: 11 November 2017,
+  Date of creation: 12 November 2017,
   Title: Write a program for to demostrate the use of conditional if...else ladder,
   Coded by: Rishikesh Agrawani
 */
@@ -733,6 +733,57 @@ void main()
   // Example 1
   if(a > b) {    // This condition is false, so move to else part
       printf("I am Malinikesh & I know %d is greater than %d\n", a, b);
+  } else if(a == 12) {  // This condition is true
+          printf("%d is equal to 12\n", a);   // Finally it will execute
+  } else {
+          printf("%d is not equal to 12\n", a);
+  }
+   
+  
+  // Example 2
+  if( b != 10) {   // This condition is true, so continue 
+      if(b == 55) { // Finally it will execute
+          printf("%d is equal to 55\n", b);
+      } 
+  } else if(b != 56) {
+          printf("%d is equal not equal to 56, it is eqaul to %d\n", b, b);
+  } else {
+          printf("%d is equal to 56\n", b);
+  }
+
+  getch();
+}
+
+/* Output:-
+12 is equal to 12
+55 is equal to 55
+*/
+```
+
+##### 19 - Write a program for to demostrate the use of nested if
+
+```C
+/*
+  Date of creation: 12 November 2017,
+  Title: Write a program for to demostrate the use of nested if,
+  Coded by: Rishikesh Agrawani
+*/
+
+#include<stdio.h>
+#include<conio.h>
+
+void main() 
+{
+  int a = 12;
+  int b = 55;
+  
+  // Example 1
+  if(a > b) {    // This condition is false, so move to else part
+      if(b == 34) { 
+          printf("%d is equal to 34\n", b);
+      } else {
+          printf("%d is equal not equal to 34, it is eqaul to %d\n", b, b);
+      }
   } else {
       if(a == 12) {  // This condition is true
           printf("%d is equal to 12\n", a);   // Finally it will execute
@@ -762,5 +813,171 @@ void main()
 /* Output:-
 12 is equal to 12
 55 is equal not equal to 34, it is eqaul to 55
+*/
+```
+
+##### 20 - Write a program to demonstrate the use of switch case statement
+
+```C
+/*
+  Date of creation: 12 November 2017,
+  Title: Write a program to demonstrate the use of switch case statement,
+  Coded by: Rishikesh Agrawani
+  Note: At a time, only 1 case will execute, if match found. Otherwise default section will execute
+*/
+
+#include<stdio.h>
+#include<conio.h>
+
+void main() 
+{
+  int n = 67;
+  int a = 10, b = 5;
+  
+  switch(n) {   // switch body starts
+      case 5:
+              printf("%d + %d = %d", a, b, a+b);
+              break;
+      case 12:
+              printf("%d - %d = %d", a, b, a-b);
+              break;             
+      case 24:
+              printf("%d * %d = %d", a, b, a*b);
+              break;  
+      case 67:  // This case matched
+              printf("%d / %d = %d", a, b, a/b);  // It will execute
+              break;  // Take the control out of switch body
+      case 8+9:
+              printf("%d % %d = %d", a, b, a%b);
+              break;
+      default:
+              printf("No match found. Enjoy programming");
+  }  // switch body ends
+  
+  printf("\nProgramming is really a nice thing in IT world.");
+
+  getch();
+}
+
+/* Output:-
+10 / 5 = 2
+Programming is really a nice thing in IT world.
+*/
+```
+
+##### 21 - Write a program to check whether the given number is even or odd
+
+```C
+/*
+  Date of creation: 12 November 2017,
+  Title: Write a program to check whether the given number is even or odd,
+  Coded by: Rishikesh Agrawani
+  Note: % is known as modulus operator/modular division operator.
+        It gives the remainder after division, eg. 12%7 = 5, 9%2 = 1, 11%8 = 3.
+        If you divide any number by 2 and remainder is 0 then that number is even.
+        Mean to say 12%2 = 0, so 12 is even.
+        13%2 = 1, so 13 is odd.
+*/
+
+#include<stdio.h>
+#include<conio.h>
+
+void main() 
+{
+  int a = 12, b = 9, c = 80;
+  
+  // Example 1
+  if(a % 2 == 0)
+  {
+      printf("%d is even\n", a);
+  } 
+  else 
+  {
+      printf("%d is odd\n", a);
+  }
+  
+  // Example 2
+  if(b % 2 == 0)
+  {
+      printf("%d is even\n", b);
+  } 
+  else 
+  {
+      printf("%d is odd\n", b);
+  }
+  
+  // Exmaple 3
+  if(c % 2 == 0)
+  {
+      printf("%d is even", c);
+  } 
+  else 
+  {
+      printf("%d is odd", c);
+  }
+
+  getch();
+}
+
+/* Output:-
+12 is even
+9 is odd
+80 is even
+*/
+```
+
+##### 22 - Write a program to find the greatest among 3 integer numbers
+
+```C
+/*
+  Date of creation: 12 November 2017,
+  Title: Write a program to find the greatest among 3 integer numbers,
+  Coded by: Rishikesh Agrawani
+*/
+
+#include<stdio.h>
+#include<conio.h>
+
+void main() 
+{
+  int a = 12, b = 9, c = 80;
+  
+  /* First method (very easy method to check but not efficient) */
+  if( (a>=b) && (a>=c)){
+      printf("1) %d is greatest\n", a);
+  }
+  
+  if( (b>=c) && (b>=a)){
+      printf("2) %d is greatest\n", b);
+  }
+  
+  if( (c>=b) && (c>=a)){
+      printf("3) %d is greatest\n", c);
+  }
+  
+  
+  /* Second method (efficient method) */
+  a = 45, b = 8, c = 3;
+  
+  if(a > b) {  // a>b
+      if(a > c) {  // a>b && a>c => a>b>c => a is greatest
+          printf("1) %d is greatest\n", a);
+      } else {  // a>b && c>a => c>a>b => c is greatest
+          printf("3) %d is greatest\n", c);
+      }
+  } else {  // b>a
+      if(b > c) {  // b>a && b>c  => b is greatest
+          printf("2) %d is greatest\n", b);
+      } else {  // b>a && c>b => c>b>a => c is greatest
+          printf("3) %d is greatest\n", c);
+      }
+  }
+  
+  getch();
+}
+
+/* Output:-
+3) 80 is greatest
+1) 45 is greatest
 */
 ```
